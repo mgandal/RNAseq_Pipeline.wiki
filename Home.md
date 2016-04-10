@@ -1,9 +1,9 @@
-**Software Used**
+### Software Used
 * [STAR](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf)
 * [Samtools](http://www.htslib.org/doc/samtools.html)
 * [HTSeq-Count](http://www-huber.embl.de/HTSeq/)
 
-Workflow
+### Workflow
 1. Download .FASTQ files
 2. Align to reference genome with STAR
 3. Merge runs, index .BAM
