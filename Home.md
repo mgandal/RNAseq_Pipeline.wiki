@@ -9,9 +9,9 @@
 * [PicardTools](https://broadinstitute.github.io/picard/)
 
 ### Workflow
-1. Download .FASTQ files
+1. Download .FASTQ files from Basespace / Synapse / SRA
 2. QC on FastQ files using FastQC / MultiQC
-3. Merge fastq files
-Align to reference genome with STAR
-3. Merge runs, index .BAM
-4. Quantify reads with HTSeq-Count
+3. Merge fastq files from same sample across lanes
+4. Align to reference genome with STAR
+5. Index, sort, QC on BAM using Picard / samtools
+6. Quantify reads with HTSeq-Count
